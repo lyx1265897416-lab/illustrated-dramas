@@ -1,8 +1,8 @@
 {
- "ver": "v3",
- "file": "paint-before-dawn-ep1-v3-720.mp4",
- "hold": "paint-before-dawn-ep1-v3-hold-720.mp4",
- "poster": "poster-v3.jpg",
+ "ver": "v4",
+ "file": "paint-before-dawn-ep1-v4-720.mp4",
+ "hold": "paint-before-dawn-ep1-v4-hold-720.mp4",
+ "poster": "poster-v4.jpg",
  "lead": 0.0,
  "options": [
   {
@@ -25,7 +25,7 @@
   },
   {
    "s": 4.11,
-   "e": 9.38,
+   "e": 9.36,
    "who": "",
    "en": "When she painted the Duke of Arden, she painted the blood on his hands.",
    "zh": "她给阿登公爵画像，画出了他手上的血。",
@@ -40,8 +40,8 @@
    "src": "asr"
   },
   {
-   "s": 17.77,
-   "e": 21.9,
+   "s": 17.79,
+   "e": 21.62,
    "who": "EMERIC",
    "en": "Lisle House. Seven nights. Name your price.",
    "zh": "莉斯尔宅。七夜。价钱你开。",
@@ -64,7 +64,7 @@
    "src": "asr"
   },
   {
-   "s": 36.87,
+   "s": 36.85,
    "e": 38.78,
    "who": "WARDLE",
    "en": "Don't uncover the mirrors.",
@@ -72,7 +72,7 @@
    "src": "asr"
   },
   {
-   "s": 39.79,
+   "s": 39.77,
    "e": 41.73,
    "who": "WARDLE",
    "en": "Don't paint after dawn.",
@@ -88,23 +88,23 @@
    "src": "asr"
   },
   {
-   "s": 48.09,
-   "e": 50.56,
+   "s": 48.13,
+   "e": 50.54,
    "who": "EMERIC",
    "en": "They say your paintings tell the truth.",
    "zh": "听说你的画会说真话。",
    "src": "asr"
   },
   {
-   "s": 51.33,
-   "e": 53.44,
+   "s": 51.29,
+   "e": 53.5,
    "who": "ISOBEL",
    "en": "They say I'm a fraud.",
    "zh": "也有人说我是骗子。",
    "src": "asr"
   },
   {
-   "s": 58.51,
+   "s": 58.29,
    "e": 61.7,
    "who": "EMERIC",
    "en": "Then lie to me… beautifully.",
@@ -112,7 +112,7 @@
    "src": "asr"
   },
   {
-   "s": 94.55,
+   "s": 93.47,
    "e": 97.64,
    "who": "EMERIC",
    "en": "Ah. So that's how it happened.",
@@ -120,24 +120,24 @@
    "src": "asr"
   },
   {
-   "s": 106.01,
-   "e": 107.86,
+   "s": 105.75,
+   "e": 106.78,
    "who": "EMERIC",
    "en": "Three hundred years.",
    "zh": "三百年了。",
    "src": "asr"
   },
   {
-   "s": 113.85,
-   "e": 119.86,
+   "s": 113.59,
+   "e": 119.29,
    "who": "EMERIC",
    "en": "Six more nights. Stay… or run before the paint dries.",
    "zh": "还有六夜。留下……或者趁颜料还没干，快跑。",
    "src": "asr"
   },
   {
-   "s": 120.45,
-   "e": 122.88,
+   "s": 119.55,
+   "e": 122.2,
    "who": "WARDLE",
    "en": "My lord. The sky.",
    "zh": "大人。天快亮了。",
