@@ -1,8 +1,8 @@
 {
- "ver": "v4",
- "file": "paint-before-dawn-ep1-v4-720.mp4",
- "hold": "paint-before-dawn-ep1-v4-hold-720.mp4",
- "poster": "poster-v4.jpg",
+ "ver": "v5",
+ "file": "paint-before-dawn-ep1-v5-720.mp4",
+ "hold": "paint-before-dawn-ep1-v5-hold-720.mp4",
+ "poster": "poster-v5.jpg",
  "lead": 0.0,
  "options": [
   {
@@ -24,7 +24,7 @@
    "src": "asr"
   },
   {
-   "s": 4.11,
+   "s": 4.13,
    "e": 9.36,
    "who": "",
    "en": "When she painted the Duke of Arden, she painted the blood on his hands.",
@@ -32,23 +32,23 @@
    "src": "asr"
   },
   {
-   "s": 10.95,
-   "e": 16.06,
+   "s": 10.97,
+   "e": 16.1,
    "who": "",
    "en": "The Academy called her a fraud. Every door in the city closed.",
    "zh": "画院说她是骗子。全城的门都对她关上了。",
    "src": "asr"
   },
   {
-   "s": 17.79,
-   "e": 21.62,
+   "s": 17.83,
+   "e": 21.14,
    "who": "EMERIC",
    "en": "Lisle House. Seven nights. Name your price.",
    "zh": "莉斯尔宅。七夜。价钱你开。",
    "src": "asr"
   },
   {
-   "s": 22.73,
+   "s": 22.75,
    "e": 30.02,
    "who": "",
    "en": "Only one client still wanted her — a man who hadn't seen his own face in three hundred years.",
@@ -56,8 +56,8 @@
    "src": "asr"
   },
   {
-   "s": 30.07,
-   "e": 32.4,
+   "s": 30.05,
+   "e": 32.42,
    "who": "WARDLE",
    "en": "You're late. Wipe your feet.",
    "zh": "你迟到了。擦脚。",
@@ -89,7 +89,7 @@
   },
   {
    "s": 48.13,
-   "e": 50.54,
+   "e": 50.52,
    "who": "EMERIC",
    "en": "They say your paintings tell the truth.",
    "zh": "听说你的画会说真话。",
@@ -104,7 +104,7 @@
    "src": "asr"
   },
   {
-   "s": 58.29,
+   "s": 58.77,
    "e": 61.7,
    "who": "EMERIC",
    "en": "Then lie to me… beautifully.",
@@ -112,32 +112,32 @@
    "src": "asr"
   },
   {
-   "s": 93.47,
-   "e": 97.64,
+   "s": 93.51,
+   "e": 97.62,
    "who": "EMERIC",
    "en": "Ah. So that's how it happened.",
    "zh": "啊。原来是这么发生的。",
    "src": "asr"
   },
   {
-   "s": 105.75,
-   "e": 106.78,
+   "s": 104.53,
+   "e": 105.56,
    "who": "EMERIC",
    "en": "Three hundred years.",
    "zh": "三百年了。",
    "src": "asr"
   },
   {
-   "s": 113.59,
-   "e": 119.29,
+   "s": 112.71,
+   "e": 118.41,
    "who": "EMERIC",
    "en": "Six more nights. Stay… or run before the paint dries.",
    "zh": "还有六夜。留下……或者趁颜料还没干，快跑。",
    "src": "asr"
   },
   {
-   "s": 119.55,
-   "e": 122.2,
+   "s": 119.05,
+   "e": 121.32,
    "who": "WARDLE",
    "en": "My lord. The sky.",
    "zh": "大人。天快亮了。",
