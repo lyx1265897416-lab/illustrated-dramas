@@ -1,0 +1,139 @@
+{
+ "ver": "v2",
+ "file": "paint-before-dawn-ep1-v2-720.mp4",
+ "hold": "paint-before-dawn-ep1-v2-hold-720.mp4",
+ "poster": "poster-v2.jpg",
+ "lead": 0.0,
+ "options": [
+  {
+   "en": "I tuck the charcoal into his breast pocket and meet his eyes: “Same chair. Tomorrow night. I'm not done with your face.”",
+   "zh": "我把炭笔塞进他胸前的口袋，迎着他的眼睛：“明晚，同一把椅子。你的脸我还没画完。”"
+  },
+  {
+   "en": "I step back and put the easel between us: “Not before you tell me who gave you that wound.”",
+   "zh": "我退后一步，把画架挡在我们中间：“先告诉我，那道伤是谁留的。”"
+  }
+ ],
+ "caps": [
+  {
+   "s": -0.05,
+   "e": 3.68,
+   "who": "",
+   "en": "Isobel Quill painted what people hid.",
+   "zh": "伊莎贝尔·奎尔画的，是人们藏起来的东西。",
+   "src": "asr"
+  },
+  {
+   "s": 4.09,
+   "e": 9.38,
+   "who": "",
+   "en": "When she painted the Duke of Arden, she painted the blood on his hands.",
+   "zh": "她给阿登公爵画像，画出了他手上的血。",
+   "src": "asr"
+  },
+  {
+   "s": 10.93,
+   "e": 16.12,
+   "who": "",
+   "en": "The Academy called her a fraud. Every door in the city closed.",
+   "zh": "画院说她是骗子。全城的门都对她关上了。",
+   "src": "asr"
+  },
+  {
+   "s": 17.29,
+   "e": 20.72,
+   "who": "EMERIC",
+   "en": "Lisle House. Seven nights. Name your price.",
+   "zh": "莉斯尔宅。七夜。价钱你开。",
+   "src": "asr"
+  },
+  {
+   "s": 22.75,
+   "e": 30.02,
+   "who": "",
+   "en": "Only one client still wanted her — a man who hadn't seen his own face in three hundred years.",
+   "zh": "只剩一位客人还要她——一个三百年没见过自己脸的男人。",
+   "src": "asr"
+  },
+  {
+   "s": 30.23,
+   "e": 32.64,
+   "who": "WARDLE",
+   "en": "You're late. Wipe your feet.",
+   "zh": "你迟到了。擦脚。",
+   "src": "asr"
+  },
+  {
+   "s": 37.21,
+   "e": 39.18,
+   "who": "WARDLE",
+   "en": "Don't uncover the mirrors.",
+   "zh": "别掀开镜子。",
+   "src": "asr"
+  },
+  {
+   "s": 40.09,
+   "e": 42.15,
+   "who": "WARDLE",
+   "en": "Don't paint after dawn.",
+   "zh": "天亮之后别再画。",
+   "src": "asr"
+  },
+  {
+   "s": 42.17,
+   "e": 44.34,
+   "who": "WARDLE",
+   "en": "And don't ask what he is.",
+   "zh": "也别问他是什么。",
+   "src": "asr"
+  },
+  {
+   "s": 51.89,
+   "e": 54.6,
+   "who": "EMERIC",
+   "en": "They say your paintings tell the truth.",
+   "zh": "听说你的画会说真话。",
+   "src": "asr"
+  },
+  {
+   "s": 56.57,
+   "e": 58.58,
+   "who": "ISOBEL",
+   "en": "They say I'm a fraud.",
+   "zh": "也有人说我是骗子。",
+   "src": "asr"
+  },
+  {
+   "s": 63.95,
+   "e": 66.78,
+   "who": "EMERIC",
+   "en": "Then lie to me… beautifully.",
+   "zh": "那就……漂亮地骗我。",
+   "src": "asr"
+  },
+  {
+   "s": 98.93,
+   "e": 102.1,
+   "who": "EMERIC",
+   "en": "Ah. So that's how it happened.",
+   "zh": "啊。原来是这么发生的。",
+   "src": "edit（Ah 是气声笑，ASR 不收，按换声后真实起点 98.97）"
+  },
+  {
+   "s": 126.27,
+   "e": 131.98,
+   "who": "EMERIC",
+   "en": "Six more nights. Stay… or run before the paint dries.",
+   "zh": "还有六夜。留下……或者趁颜料还没干，快跑。",
+   "src": "asr"
+  },
+  {
+   "s": 132.77,
+   "e": 135.14,
+   "who": "WARDLE",
+   "en": "My lord. The sky.",
+   "zh": "大人。天快亮了。",
+   "src": "asr"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Paint Me Before Dawn · Episode 1</title>
+<style>
+/* 单集播放器：竖屏视频居中；字幕页面叠加（?lang=zh 中英双语 / ?lang=en 只英文）；菜单与状态全英文；结尾两个选项 */
+:root{--bg:#0e0c0b;--fg:#f1ebe1;--mute:#a59a8c;--gold:#d6b46a;--ink:#1a1408;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);font:15px/1.45 -apple-system,"Helvetica Neue","PingFang SC",sans-serif}
+.stage{position:relative;height:100%;max-height:100dvh;aspect-ratio:9/16;max-width:100vw;margin:0 auto;background:#000;overflow:hidden}
+video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.top{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:max(10px,env(safe-area-inset-top)) 12px 18px;background:linear-gradient(rgba(0,0,0,.55),transparent);z-index:3}
+.title{font-size:13px;letter-spacing:.06em}.title b{color:var(--gold);font-weight:600;display:block;font-size:11px;letter-spacing:.12em}
+.btn{width:40px;height:40px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.35);color:var(--fg);display:inline-flex;align-items:center;justify-content:center;font:600 12px/1 inherit;cursor:pointer}
+.btn[aria-pressed=false]{opacity:.5}
+.cap{position:absolute;left:14px;right:14px;bottom:calc(86px + env(safe-area-inset-bottom));text-align:center;pointer-events:none;z-index:2;text-shadow:0 1px 3px #000,0 0 10px rgba(0,0,0,.8)}
+.cap .en{font-size:16px;font-weight:500}.cap .zh{font-size:14px;color:#e6dccb;margin-top:2px}.cap small{display:block;color:var(--gold);font-size:10.5px;letter-spacing:.1em;font-weight:600;text-transform:uppercase}
+.bar{position:absolute;left:0;right:0;bottom:0;padding:16px 12px max(12px,env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(0,0,0,.7));display:flex;align-items:center;gap:10px;z-index:3}
+.bar .pp{width:34px;height:34px}.time{font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums;min-width:78px}
+input[type=range]{flex:1;accent-color:var(--gold);height:20px}
+.spd{border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.35);color:var(--fg);border-radius:999px;padding:5px 10px;font:600 12px inherit;cursor:pointer;min-width:48px}
+.end{position:absolute;left:0;right:0;bottom:0;padding:22px 16px calc(84px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:10px;background:linear-gradient(transparent,rgba(0,0,0,.85) 40%);z-index:4}
+.end p{margin:0;color:var(--gold);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.opt{background:rgba(24,20,18,.85);border:1px solid rgba(214,180,106,.5);color:var(--fg);border-radius:12px;padding:11px 14px;font:inherit;text-align:left;cursor:pointer}
+.opt span{display:block;font-size:12.5px;color:var(--mute);margin-top:3px}
+.opt:hover,.opt:focus-visible,.opt.on{background:var(--gold);color:var(--ink)}.opt:hover span,.opt.on span{color:#3a2c12}
+.note{font-size:12px;color:var(--mute);text-align:center;min-height:1em}
+.tap{position:absolute;inset:0;z-index:5;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.4);border:0;color:var(--fg);font:inherit;cursor:pointer}
+.tap i{font-style:normal;border:1px solid var(--fg);border-radius:999px;padding:10px 22px}
+.spin{position:absolute;left:50%;top:50%;width:34px;height:34px;margin:-17px;border:3px solid rgba(255,255,255,.25);border-top-color:var(--gold);border-radius:50%;animation:r .9s linear infinite;z-index:2}
+@keyframes r{to{transform:rotate(360deg)}}[hidden]{display:none!important}
+</style></head><body>
+<div class="stage" id="stage">
+  <video id="v" playsinline preload="auto"></video>
+  <video id="h" playsinline muted loop preload="auto" hidden></video>
+  <div class="spin" id="spin" hidden></div>
+  <div class="top"><div class="title"><b>EPISODE 1 · NIGHT ONE</b>Paint Me Before Dawn</div>
+    <div style="display:flex;gap:8px"><button class="btn" id="cc" aria-pressed="true" title="Subtitles">CC</button><button class="btn" id="lg" title="Language"></button></div></div>
+  <div class="cap" id="cap"></div>
+  <div class="end" id="end" hidden></div>
+  <div class="bar" id="bar"><button class="btn pp" id="pp" aria-label="Play">
+    <svg id="ic" width="14" height="14" viewBox="0 0 14 14"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg></button>
+    <span class="time" id="tm">0:00 / 0:00</span><input type="range" id="sk" min="0" max="1000" value="0" aria-label="Seek"><button class="spd" id="sp">1×</button></div>
+  <button class="tap" id="tap"><i>Tap to play with sound</i></button>
+</div>
+<script>
+const Q=new URLSearchParams(location.search); let L=Q.get('lang')||((navigator.language||'').toLowerCase().startsWith('zh')?'zh':'en');
+const $=s=>document.getElementById(s), esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const h=$('h'),v=$('v'),cap=$('cap'),end=$('end'),tap=$('tap'),sk=$('sk');let D=null,ccOn=true,seeking=false,picked=-1;
+const SPEEDS=[1,1.25,1.5,2,0.75];let si=0;
+const fmt=t=>{t=+t||0;return Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')};
+function setIcon(){$('ic').innerHTML=v.paused?'<path d="M3 1.5v11l9-5.5z" fill="currentColor"/>':'<path d="M3 1.5h3v11H3zM8 1.5h3v11H8z" fill="currentColor"/>';$('pp').setAttribute('aria-label',v.paused?'Play':'Pause')}
+function go(){tap.hidden=true;v.muted=false;v.play().catch(e=>{if(e&&e.name==='NotAllowedError'){v.muted=true;tap.hidden=false;v.play().catch(()=>{})}})}
+function toggle(){if(v.muted||!tap.hidden){go();return}if(!end.hidden&&v.ended)return;v.paused?v.play():v.pause()}
+function drawEnd(){end.innerHTML='<p>Your move</p>'+D.options.map((o,i)=>`<button class="opt${i===picked?' on':''}" data-i="${i}">${esc(o.en)}${L==='zh'?`<span>${esc(o.zh)}</span>`:''}</button>`).join('')+'<div class="note" id="nt"></div>';
+  end.querySelectorAll('.opt').forEach(b=>b.onclick=e=>{e.stopPropagation();picked=+b.dataset.i;drawEnd();$('nt').textContent='Choice saved · Episode 2 coming soon'})}
+function drawCap(){if(!D||!ccOn||!end.hidden){cap.innerHTML='';return}const t=v.currentTime,c=D.caps.find(c=>t>=c.s&&t<c.e);
+  cap.innerHTML=c?`${c.who?`<small>${esc(c.who)}</small>`:''}<div class="en">${esc(c.en)}</div>${L==='zh'?`<div class="zh">${esc(c.zh)}</div>`:''}`:''}
+function setLang(l){L=l;$('lg').textContent=L==='zh'?'中':'EN';const u=new URL(location);u.searchParams.set('lang',L);history.replaceState(null,'',u);drawCap();if(!end.hidden)drawEnd()}
+$('lg').onclick=e=>{e.stopPropagation();setLang(L==='zh'?'en':'zh')};
+$('cc').onclick=e=>{e.stopPropagation();ccOn=!ccOn;$('cc').setAttribute('aria-pressed',ccOn);drawCap()};
+$('pp').onclick=e=>{e.stopPropagation();toggle()};
+$('sp').onclick=e=>{e.stopPropagation();si=(si+1)%SPEEDS.length;v.playbackRate=SPEEDS[si];$('sp').textContent=SPEEDS[si]+'×'};
+$('bar').onclick=e=>e.stopPropagation();end.onclick=e=>e.stopPropagation();
+$('stage').onclick=()=>toggle();tap.onclick=e=>{e.stopPropagation();go()};
+sk.oninput=()=>{seeking=true;if(v.duration)$('tm').textContent=fmt(sk.value/1000*v.duration)+' / '+fmt(v.duration)};
+sk.onchange=()=>{if(v.duration){v.currentTime=sk.value/1000*v.duration;if(v.currentTime<v.duration-0.3)end.hidden=true}seeking=false;drawCap()};
+v.ontimeupdate=()=>{if(!seeking&&v.duration){sk.value=Math.round(v.currentTime/v.duration*1000);$('tm').textContent=fmt(v.currentTime)+' / '+fmt(v.duration)}
+  if(D&&end.hidden&&v.duration&&v.currentTime>=v.duration-D.lead){drawEnd();end.hidden=false}drawCap()};
+v.onplay=v.onpause=setIcon;v.onwaiting=()=>{setTimeout(()=>{$('spin').hidden=!(v.readyState<3&&!v.paused)},350)};v.onplaying=v.oncanplay=()=>{$('spin').hidden=true};
+v.onended=()=>{drawEnd();end.hidden=false;cap.innerHTML='';if(D&&D.hold){h.hidden=false;h.currentTime=0;h.play().catch(()=>{})}};
+v.onseeking=()=>{if(!h.hidden&&v.currentTime<v.duration-0.3){h.pause();h.hidden=true}};
+let retried=false;v.onerror=()=>{if(retried)return;retried=true;const t=v.currentTime||0,was=!v.paused;v.src=v.src.split('&r=')[0]+'&r='+Date.now();v.load();
+  v.addEventListener('loadedmetadata',()=>{v.currentTime=t;if(was)go()},{once:true})};
+fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{D=d;v.src=d.file+'?v='+d.ver;if(d.hold){h.src=d.hold+'?v='+d.ver;h.preload='metadata';v.addEventListener('timeupdate',function pre(){if(v.duration&&v.currentTime>v.duration-25){h.preload='auto';h.load();v.removeEventListener('timeupdate',pre)}})}v.poster=d.poster||'';setLang(L)}).catch(()=>{cap.textContent='Could not load data.json'});
+</script>
+</body></html>
