@@ -1,8 +1,8 @@
 {
- "ver": "v2",
- "file": "paint-before-dawn-ep1-v2-720.mp4",
- "hold": "paint-before-dawn-ep1-v2-hold-720.mp4",
- "poster": "poster-v2.jpg",
+ "ver": "v3",
+ "file": "paint-before-dawn-ep1-v3-720.mp4",
+ "hold": "paint-before-dawn-ep1-v3-hold-720.mp4",
+ "poster": "poster-v3.jpg",
  "lead": 0.0,
  "options": [
   {
@@ -10,8 +10,8 @@
    "zh": "我把炭笔塞进他胸前的口袋，迎着他的眼睛：“明晚，同一把椅子。你的脸我还没画完。”"
   },
   {
-   "en": "I step back and put the easel between us: “Not before you tell me who gave you that wound.”",
-   "zh": "我退后一步，把画架挡在我们中间：“先告诉我，那道伤是谁留的。”"
+   "en": "I duck under his arm and put the easel between us: “Not before you tell me who gave you that wound.”",
+   "zh": "我从他手臂下钻出去，把画架挡在我们中间：“先告诉我，那道伤是谁留的。”"
   }
  ],
  "caps": [
@@ -24,7 +24,7 @@
    "src": "asr"
   },
   {
-   "s": 4.09,
+   "s": 4.11,
    "e": 9.38,
    "who": "",
    "en": "When she painted the Duke of Arden, she painted the blood on his hands.",
@@ -32,23 +32,23 @@
    "src": "asr"
   },
   {
-   "s": 10.93,
-   "e": 16.12,
+   "s": 10.95,
+   "e": 16.06,
    "who": "",
    "en": "The Academy called her a fraud. Every door in the city closed.",
    "zh": "画院说她是骗子。全城的门都对她关上了。",
    "src": "asr"
   },
   {
-   "s": 17.29,
-   "e": 20.72,
+   "s": 17.77,
+   "e": 21.9,
    "who": "EMERIC",
    "en": "Lisle House. Seven nights. Name your price.",
    "zh": "莉斯尔宅。七夜。价钱你开。",
    "src": "asr"
   },
   {
-   "s": 22.75,
+   "s": 22.73,
    "e": 30.02,
    "who": "",
    "en": "Only one client still wanted her — a man who hadn't seen his own face in three hundred years.",
@@ -56,80 +56,88 @@
    "src": "asr"
   },
   {
-   "s": 30.23,
-   "e": 32.64,
+   "s": 30.07,
+   "e": 32.4,
    "who": "WARDLE",
    "en": "You're late. Wipe your feet.",
    "zh": "你迟到了。擦脚。",
    "src": "asr"
   },
   {
-   "s": 37.21,
-   "e": 39.18,
+   "s": 36.87,
+   "e": 38.78,
    "who": "WARDLE",
    "en": "Don't uncover the mirrors.",
    "zh": "别掀开镜子。",
    "src": "asr"
   },
   {
-   "s": 40.09,
-   "e": 42.15,
+   "s": 39.79,
+   "e": 41.73,
    "who": "WARDLE",
    "en": "Don't paint after dawn.",
    "zh": "天亮之后别再画。",
    "src": "asr"
   },
   {
-   "s": 42.17,
-   "e": 44.34,
+   "s": 41.75,
+   "e": 43.84,
    "who": "WARDLE",
    "en": "And don't ask what he is.",
    "zh": "也别问他是什么。",
    "src": "asr"
   },
   {
-   "s": 51.89,
-   "e": 54.6,
+   "s": 48.09,
+   "e": 50.56,
    "who": "EMERIC",
    "en": "They say your paintings tell the truth.",
    "zh": "听说你的画会说真话。",
    "src": "asr"
   },
   {
-   "s": 56.57,
-   "e": 58.58,
+   "s": 51.33,
+   "e": 53.44,
    "who": "ISOBEL",
    "en": "They say I'm a fraud.",
    "zh": "也有人说我是骗子。",
    "src": "asr"
   },
   {
-   "s": 63.95,
-   "e": 66.78,
+   "s": 58.51,
+   "e": 61.7,
    "who": "EMERIC",
    "en": "Then lie to me… beautifully.",
    "zh": "那就……漂亮地骗我。",
    "src": "asr"
   },
   {
-   "s": 98.93,
-   "e": 102.1,
+   "s": 94.55,
+   "e": 97.64,
    "who": "EMERIC",
    "en": "Ah. So that's how it happened.",
    "zh": "啊。原来是这么发生的。",
-   "src": "edit（Ah 是气声笑，ASR 不收，按换声后真实起点 98.97）"
+   "src": "asr"
   },
   {
-   "s": 126.27,
-   "e": 131.98,
+   "s": 106.01,
+   "e": 107.86,
+   "who": "EMERIC",
+   "en": "Three hundred years.",
+   "zh": "三百年了。",
+   "src": "asr"
+  },
+  {
+   "s": 113.85,
+   "e": 119.86,
    "who": "EMERIC",
    "en": "Six more nights. Stay… or run before the paint dries.",
    "zh": "还有六夜。留下……或者趁颜料还没干，快跑。",
    "src": "asr"
   },
   {
-   "s": 132.77,
-   "e": 135.14,
+   "s": 120.45,
+   "e": 122.88,
    "who": "WARDLE",
    "en": "My lord. The sky.",
    "zh": "大人。天快亮了。",
