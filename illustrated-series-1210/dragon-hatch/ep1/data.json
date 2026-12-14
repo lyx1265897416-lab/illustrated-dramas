@@ -1,131 +1,131 @@
 {
- "video": "ep1_720_v4.mp4",
- "hold": "ep1_hold_720_v4.mp4",
- "hold_audio": "ep1_hold_audio_v4.m4a",
- "duration": 111.458,
+ "video": "ep1_720_v5.mp4",
+ "hold": "ep1_hold_720_v5.mp4",
+ "hold_audio": "ep1_hold_audio_v5.m4a",
+ "duration": 106.875,
  "captions": [
   {
    "s": 1.84,
-   "e": 5.2,
+   "e": 5.18,
    "en": "The box Wren Hale carried had a heartbeat.",
    "zh": "雷恩·黑尔运的那只盒子，有心跳。"
   },
   {
    "s": 5.5,
-   "e": 9.21,
+   "e": 8.97,
    "en": "She carried anything across the border, and never asked what.",
    "zh": "她什么都运，过边境，从不问是什么。"
   },
   {
-   "s": 9.26,
+   "s": 9.02,
    "e": 11.38,
    "en": "Triple pay. Don't open it.",
    "zh": "三倍价钱。别打开。"
   },
   {
    "s": 15.18,
-   "e": 18.16,
+   "e": 17.84,
    "en": "Tonight, she broke the only rule.",
    "zh": "今晚，她破了唯一的规矩。",
    "pos": "mid"
   },
   {
-   "s": 25.45,
-   "e": 26.45,
+   "s": 25.41,
+   "e": 26.41,
    "en": "Oh!",
    "zh": "哦！"
   },
   {
-   "s": 28.73,
-   "e": 32.2,
+   "s": 28.69,
+   "e": 32.16,
    "en": "Dragons belong to the first hand that touches them.",
    "zh": "龙，属于第一只碰到它的手。"
   },
   {
-   "s": 35.72,
-   "e": 39.07,
+   "s": 34.97,
+   "e": 38.32,
    "en": "Hey. No. No fire — I rent.",
    "zh": "喂。不行。不许喷火——房子是租的。"
   },
   {
-   "s": 45.29,
-   "e": 48.08,
+   "s": 44.54,
+   "e": 47.34,
    "en": "And its king had come to take it back.",
    "zh": "而它的王，来要回它了。",
    "pos": "top"
   },
   {
-   "s": 60.48,
-   "e": 62.68,
+   "s": 57.67,
+   "e": 60.01,
    "en": "Give it to me. Slowly.",
    "zh": "给我。慢一点。",
    "pos": "mid"
   },
   {
-   "s": 69.29,
-   "e": 71.9,
+   "s": 68.21,
+   "e": 70.08,
    "en": "It imprinted. On a thief.",
    "zh": "它认主了。认了个贼。",
    "pos": "mid"
   },
   {
-   "s": 72.13,
-   "e": 74.52,
+   "s": 70.13,
+   "e": 72.57,
    "en": "Courier. Thieves get paid less.",
    "zh": "是信使。贼拿的钱少。",
    "pos": "mid"
   },
   {
-   "s": 76.23,
-   "e": 78.89,
+   "s": 73.4,
+   "e": 76.07,
    "en": "You're holding the heir of the Ash Court.",
    "zh": "你手里的，是灰烬王廷的继承人。",
    "pos": "top"
   },
   {
-   "s": 79.3,
-   "e": 81.85,
+   "s": 76.15,
+   "e": 78.55,
    "en": "Take it from you now, and it dies.",
    "zh": "现在把它从你身上拿走，它会死。",
    "pos": "mid"
   },
   {
-   "s": 84.21,
-   "e": 85.6,
+   "s": 79.94,
+   "e": 81.77,
    "en": "So I'm taking you.",
    "zh": "所以，我带走你。",
    "pos": "mid"
   },
   {
-   "s": 86.77,
-   "e": 89.82,
+   "s": 82.35,
+   "e": 85.4,
    "en": "City Watch! Open up — smuggler's den!",
    "zh": "城卫！开门——走私窝点！",
    "pos": "mid"
   },
   {
-   "s": 90.46,
-   "e": 91.96,
+   "s": 86.04,
+   "e": 87.54,
    "en": "I didn't call them.",
    "zh": "不是我叫的。"
   },
   {
-   "s": 92.22,
-   "e": 94.67,
+   "s": 88.03,
+   "e": 90.01,
    "en": "No. Whoever paid you did.",
    "zh": "不是你。是付你钱的人。"
   },
   {
-   "s": 104.44,
-   "e": 107.22,
+   "s": 98.89,
+   "e": 102.93,
    "en": "Hold on to me — or wait for the Watch.",
    "zh": "抓紧我，或者等城卫来。",
    "pos": "mid"
   }
  ],
  "title": {
-  "s": 48.19,
-  "e": 51.19,
+  "s": 46.55,
+  "e": 49.55,
   "en": "HIS DRAGON HATCHED IN MY HANDS",
   "zh": "龙王的蛋，在我手里破壳了"
  },
