@@ -1,8 +1,8 @@
 {
- "ver": "v5",
- "file": "paint-before-dawn-ep1-v5-720.mp4",
- "hold": "paint-before-dawn-ep1-v5-hold-720.mp4",
- "poster": "poster-v5.jpg",
+ "ver": "v6b",
+ "file": "paint-before-dawn-ep1-v6b-720.mp4",
+ "hold": "paint-before-dawn-ep1-v6b-hold-720.mp4",
+ "poster": "poster-v6b.jpg",
  "lead": 0.0,
  "options": [
   {
@@ -24,7 +24,7 @@
    "src": "asr"
   },
   {
-   "s": 4.13,
+   "s": 4.09,
    "e": 9.36,
    "who": "",
    "en": "When she painted the Duke of Arden, she painted the blood on his hands.",
@@ -32,7 +32,7 @@
    "src": "asr"
   },
   {
-   "s": 10.97,
+   "s": 10.93,
    "e": 16.1,
    "who": "",
    "en": "The Academy called her a fraud. Every door in the city closed.",
@@ -40,15 +40,15 @@
    "src": "asr"
   },
   {
-   "s": 17.83,
-   "e": 21.14,
+   "s": 17.69,
+   "e": 22.42,
    "who": "EMERIC",
    "en": "Lisle House. Seven nights. Name your price.",
    "zh": "莉斯尔宅。七夜。价钱你开。",
    "src": "asr"
   },
   {
-   "s": 22.75,
+   "s": 22.91,
    "e": 30.02,
    "who": "",
    "en": "Only one client still wanted her — a man who hadn't seen his own face in three hundred years.",
@@ -57,14 +57,14 @@
   },
   {
    "s": 30.05,
-   "e": 32.42,
+   "e": 32.4,
    "who": "WARDLE",
    "en": "You're late. Wipe your feet.",
    "zh": "你迟到了。擦脚。",
    "src": "asr"
   },
   {
-   "s": 36.85,
+   "s": 36.83,
    "e": 38.78,
    "who": "WARDLE",
    "en": "Don't uncover the mirrors.",
@@ -72,7 +72,7 @@
    "src": "asr"
   },
   {
-   "s": 39.77,
+   "s": 39.75,
    "e": 41.73,
    "who": "WARDLE",
    "en": "Don't paint after dawn.",
@@ -88,7 +88,7 @@
    "src": "asr"
   },
   {
-   "s": 48.13,
+   "s": 48.11,
    "e": 50.52,
    "who": "EMERIC",
    "en": "They say your paintings tell the truth.",
@@ -96,8 +96,8 @@
    "src": "asr"
   },
   {
-   "s": 51.29,
-   "e": 53.5,
+   "s": 51.27,
+   "e": 53.48,
    "who": "ISOBEL",
    "en": "They say I'm a fraud.",
    "zh": "也有人说我是骗子。",
@@ -112,31 +112,31 @@
    "src": "asr"
   },
   {
-   "s": 93.51,
-   "e": 97.62,
+   "s": 94.43,
+   "e": 97.64,
    "who": "EMERIC",
    "en": "Ah. So that's how it happened.",
    "zh": "啊。原来是这么发生的。",
    "src": "asr"
   },
   {
-   "s": 104.53,
-   "e": 105.56,
+   "s": 104.31,
+   "e": 105.7,
    "who": "EMERIC",
    "en": "Three hundred years.",
    "zh": "三百年了。",
-   "src": "asr"
+   "src": "asr+lip"
   },
   {
-   "s": 112.71,
-   "e": 118.41,
+   "s": 112.0,
+   "e": 117.96,
    "who": "EMERIC",
    "en": "Six more nights. Stay… or run before the paint dries.",
    "zh": "还有六夜。留下……或者趁颜料还没干，快跑。",
    "src": "asr"
   },
   {
-   "s": 119.05,
+   "s": 118.61,
    "e": 121.32,
    "who": "WARDLE",
    "en": "My lord. The sky.",
