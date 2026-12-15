@@ -1,23 +1,23 @@
 {
- "video": "ep1_720_v7.mp4",
- "hold": "ep1_hold_720_v7.mp4",
- "hold_audio": "ep1_hold_audio_v7.m4a",
- "duration": 106.208,
+ "video": "ep1_720_v8.mp4",
+ "hold": "ep1_hold_720_v8.mp4",
+ "hold_audio": "ep1_hold_audio_v8.m4a",
+ "duration": 104.875,
  "captions": [
   {
    "s": 1.84,
-   "e": 5.2,
+   "e": 4.7,
    "en": "The box Wren Hale carried had a heartbeat.",
    "zh": "雷恩·黑尔运的那只盒子，有心跳。"
   },
   {
-   "s": 5.52,
-   "e": 8.97,
+   "s": 5.44,
+   "e": 8.93,
    "en": "She'd run anything across the border, and never ask what.",
    "zh": "她什么都运，过边境，从不问是什么。"
   },
   {
-   "s": 9.02,
+   "s": 8.98,
    "e": 11.38,
    "en": "Triple pay. Don't open it.",
    "zh": "三倍价钱。别打开。"
@@ -49,83 +49,83 @@
   },
   {
    "s": 45.09,
-   "e": 47.88,
+   "e": 47.82,
    "en": "And its king had come to take it back.",
    "zh": "而它的王，来要回它了。",
    "pos": "top"
   },
   {
-   "s": 57.31,
-   "e": 59.65,
+   "s": 55.01,
+   "e": 57.35,
    "en": "Give it to me. Slowly.",
    "zh": "给我。慢一点。",
    "pos": "mid"
   },
   {
-   "s": 67.9,
-   "e": 69.79,
+   "s": 65.49,
+   "e": 67.43,
    "en": "It imprinted. On a thief.",
    "zh": "它认主了。认了个贼。",
    "pos": "mid"
   },
   {
-   "s": 69.84,
-   "e": 72.28,
+   "s": 67.48,
+   "e": 69.86,
    "en": "Courier. Thieves get paid less.",
    "zh": "是信使。贼拿的钱少。",
    "pos": "mid"
   },
   {
-   "s": 73.11,
-   "e": 75.78,
+   "s": 70.7,
+   "e": 73.36,
    "en": "You're holding the heir of the Ash Court.",
    "zh": "你手里的，是灰烬王廷的继承人。",
    "pos": "top"
   },
   {
-   "s": 75.9,
-   "e": 78.27,
+   "s": 73.44,
+   "e": 75.85,
    "en": "Take it from you now, and it dies.",
    "zh": "现在把它从你身上拿走，它会死。",
    "pos": "mid"
   },
   {
-   "s": 79.56,
-   "e": 81.58,
+   "s": 78.27,
+   "e": 80.25,
    "en": "So I'm taking you.",
    "zh": "所以，我带走你。",
    "pos": "mid"
   },
   {
-   "s": 81.68,
-   "e": 84.74,
+   "s": 80.39,
+   "e": 83.46,
    "en": "City Watch! Open up — smuggler's den!",
    "zh": "城卫！开门——走私窝点！",
    "pos": "mid"
   },
   {
-   "s": 85.37,
-   "e": 86.88,
+   "s": 84.08,
+   "e": 85.58,
    "en": "I didn't call them.",
    "zh": "不是我叫的。"
   },
   {
-   "s": 87.39,
-   "e": 89.36,
+   "s": 86.09,
+   "e": 88.07,
    "en": "No. Whoever paid you did.",
    "zh": "不是你。是付你钱的人。"
   },
   {
-   "s": 98.23,
-   "e": 103.84,
+   "s": 96.94,
+   "e": 100.97,
    "en": "Hold on to me — or wait for the Watch.",
    "zh": "抓紧我，或者等城卫来。",
    "pos": "mid"
   }
  ],
  "title": {
-  "s": 47.44,
-  "e": 50.44,
+  "s": 47.31,
+  "e": 50.31,
   "en": "HIS DRAGON HATCHED IN MY HANDS",
   "zh": "龙王的蛋，在我手里破壳了"
  },
