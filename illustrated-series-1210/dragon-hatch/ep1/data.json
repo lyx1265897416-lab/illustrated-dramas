@@ -1,19 +1,19 @@
 {
- "video": "ep1_720_v6.mp4",
- "hold": "ep1_hold_720_v6.mp4",
- "hold_audio": "ep1_hold_audio_v6.m4a",
- "duration": 106.667,
+ "video": "ep1_720_v7.mp4",
+ "hold": "ep1_hold_720_v7.mp4",
+ "hold_audio": "ep1_hold_audio_v7.m4a",
+ "duration": 106.208,
  "captions": [
   {
    "s": 1.84,
-   "e": 5.18,
+   "e": 5.2,
    "en": "The box Wren Hale carried had a heartbeat.",
    "zh": "雷恩·黑尔运的那只盒子，有心跳。"
   },
   {
-   "s": 5.5,
+   "s": 5.52,
    "e": 8.97,
-   "en": "She carried anything across the border, and never asked what.",
+   "en": "She'd run anything across the border, and never ask what.",
    "zh": "她什么都运，过边境，从不问是什么。"
   },
   {
@@ -24,20 +24,20 @@
   },
   {
    "s": 15.18,
-   "e": 17.84,
+   "e": 18.16,
    "en": "Tonight, she broke the only rule.",
    "zh": "今晚，她破了唯一的规矩。",
    "pos": "mid"
   },
   {
-   "s": 25.41,
-   "e": 26.41,
+   "s": 26.5,
+   "e": 27.5,
    "en": "Oh!",
    "zh": "哦！"
   },
   {
    "s": 28.69,
-   "e": 32.16,
+   "e": 32.18,
    "en": "Dragons belong to the first hand that touches them.",
    "zh": "龙，属于第一只碰到它的手。"
   },
@@ -49,75 +49,75 @@
   },
   {
    "s": 45.09,
-   "e": 47.9,
+   "e": 47.88,
    "en": "And its king had come to take it back.",
    "zh": "而它的王，来要回它了。",
    "pos": "top"
   },
   {
-   "s": 57.25,
-   "e": 59.63,
+   "s": 57.31,
+   "e": 59.65,
    "en": "Give it to me. Slowly.",
    "zh": "给我。慢一点。",
    "pos": "mid"
   },
   {
-   "s": 67.87,
-   "e": 69.75,
+   "s": 67.9,
+   "e": 69.79,
    "en": "It imprinted. On a thief.",
    "zh": "它认主了。认了个贼。",
    "pos": "mid"
   },
   {
-   "s": 69.8,
-   "e": 72.24,
+   "s": 69.84,
+   "e": 72.28,
    "en": "Courier. Thieves get paid less.",
    "zh": "是信使。贼拿的钱少。",
    "pos": "mid"
   },
   {
-   "s": 73.07,
-   "e": 75.74,
+   "s": 73.11,
+   "e": 75.78,
    "en": "You're holding the heir of the Ash Court.",
    "zh": "你手里的，是灰烬王廷的继承人。",
    "pos": "top"
   },
   {
-   "s": 75.81,
-   "e": 78.21,
+   "s": 75.9,
+   "e": 78.27,
    "en": "Take it from you now, and it dies.",
    "zh": "现在把它从你身上拿走，它会死。",
    "pos": "mid"
   },
   {
-   "s": 79.44,
-   "e": 81.37,
+   "s": 79.56,
+   "e": 81.58,
    "en": "So I'm taking you.",
    "zh": "所以，我带走你。",
    "pos": "mid"
   },
   {
-   "s": 82.14,
-   "e": 85.2,
+   "s": 81.68,
+   "e": 84.74,
    "en": "City Watch! Open up — smuggler's den!",
    "zh": "城卫！开门——走私窝点！",
    "pos": "mid"
   },
   {
-   "s": 85.83,
-   "e": 87.33,
+   "s": 85.37,
+   "e": 86.88,
    "en": "I didn't call them.",
    "zh": "不是我叫的。"
   },
   {
-   "s": 87.82,
-   "e": 89.8,
+   "s": 87.39,
+   "e": 89.36,
    "en": "No. Whoever paid you did.",
    "zh": "不是你。是付你钱的人。"
   },
   {
-   "s": 98.69,
-   "e": 102.72,
+   "s": 98.23,
+   "e": 103.84,
    "en": "Hold on to me — or wait for the Watch.",
    "zh": "抓紧我，或者等城卫来。",
    "pos": "mid"
