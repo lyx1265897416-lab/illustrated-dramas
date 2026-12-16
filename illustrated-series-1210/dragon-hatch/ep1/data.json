@@ -1,8 +1,8 @@
 {
- "video": "ep1_720_v11.mp4",
- "hold": "ep1_hold_720_v11.mp4",
- "hold_audio": "ep1_hold_audio_v11.m4a",
- "duration": 98.75,
+ "video": "ep1_720_v12.mp4",
+ "hold": "ep1_hold_720_v12.mp4",
+ "hold_audio": "ep1_hold_audio_v12.m4a",
+ "duration": 98.792,
  "captions": [
   {
    "s": 1.84,
@@ -91,33 +91,33 @@
   },
   {
    "s": 72.44,
-   "e": 74.22,
+   "e": 74.26,
    "en": "So I'm taking you.",
    "zh": "所以，我带走你。",
    "pos": "mid"
   },
   {
-   "s": 74.27,
-   "e": 77.34,
+   "s": 74.31,
+   "e": 77.14,
    "en": "City Watch! Open up — smuggler's den!",
    "zh": "城卫！开门——走私窝点！",
    "pos": "mid"
   },
   {
-   "s": 77.96,
-   "e": 79.46,
+   "s": 78.0,
+   "e": 79.5,
    "en": "I didn't call them.",
    "zh": "不是我叫的。"
   },
   {
-   "s": 79.95,
-   "e": 81.99,
+   "s": 79.99,
+   "e": 82.03,
    "en": "No. Whoever paid you did.",
    "zh": "不是你。是付你钱的人。"
   },
   {
-   "s": 90.81,
-   "e": 94.85,
+   "s": 90.85,
+   "e": 94.89,
    "en": "Hold on to me — or wait for the Watch.",
    "zh": "抓紧我，或者等城卫来。",
    "pos": "mid"
