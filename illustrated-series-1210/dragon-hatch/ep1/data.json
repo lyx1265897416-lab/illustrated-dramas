@@ -1,8 +1,8 @@
 {
- "video": "ep1_720_v9.mp4",
- "hold": "ep1_hold_720_v9.mp4",
- "hold_audio": "ep1_hold_audio_v9.m4a",
- "duration": 101.792,
+ "video": "ep1_720_v10.mp4",
+ "hold": "ep1_hold_720_v10.mp4",
+ "hold_audio": "ep1_hold_audio_v10.m4a",
+ "duration": 101.708,
  "captions": [
   {
    "s": 1.84,
@@ -48,84 +48,84 @@
    "zh": "喂。不行。不许喷火——房子是租的。"
   },
   {
-   "s": 42.16,
-   "e": 44.96,
+   "s": 42.2,
+   "e": 44.98,
    "en": "And its king had come to take it back.",
    "zh": "而它的王，来要回它了。",
    "pos": "top"
   },
   {
-   "s": 51.65,
-   "e": 53.99,
+   "s": 51.56,
+   "e": 53.9,
    "en": "Give it to me. Slowly.",
    "zh": "给我。慢一点。",
    "pos": "mid"
   },
   {
-   "s": 62.19,
-   "e": 64.08,
+   "s": 62.11,
+   "e": 64.0,
    "en": "It imprinted. On a thief.",
    "zh": "它认主了。认了个贼。",
    "pos": "mid"
   },
   {
-   "s": 64.13,
-   "e": 66.57,
+   "s": 64.05,
+   "e": 66.49,
    "en": "Courier. Thieves get paid less.",
    "zh": "是信使。贼拿的钱少。",
    "pos": "mid"
   },
   {
-   "s": 67.4,
-   "e": 70.07,
+   "s": 67.32,
+   "e": 69.99,
    "en": "You're holding the heir of the Ash Court.",
    "zh": "你手里的，是灰烬王廷的继承人。",
    "pos": "top"
   },
   {
-   "s": 70.15,
-   "e": 72.56,
+   "s": 70.06,
+   "e": 72.48,
    "en": "Take it from you now, and it dies.",
    "zh": "现在把它从你身上拿走，它会死。",
    "pos": "mid"
   },
   {
-   "s": 75.44,
-   "e": 77.26,
+   "s": 75.36,
+   "e": 77.17,
    "en": "So I'm taking you.",
    "zh": "所以，我带走你。",
    "pos": "mid"
   },
   {
-   "s": 77.31,
-   "e": 80.36,
+   "s": 77.22,
+   "e": 80.28,
    "en": "City Watch! Open up — smuggler's den!",
    "zh": "城卫！开门——走私窝点！",
    "pos": "mid"
   },
   {
-   "s": 81.0,
-   "e": 82.5,
+   "s": 80.92,
+   "e": 82.42,
    "en": "I didn't call them.",
    "zh": "不是我叫的。"
   },
   {
-   "s": 82.99,
-   "e": 85.03,
+   "s": 82.91,
+   "e": 84.95,
    "en": "No. Whoever paid you did.",
    "zh": "不是你。是付你钱的人。"
   },
   {
-   "s": 93.85,
-   "e": 101.88,
+   "s": 93.77,
+   "e": 97.81,
    "en": "Hold on to me — or wait for the Watch.",
    "zh": "抓紧我，或者等城卫来。",
    "pos": "mid"
   }
  ],
  "title": {
-  "s": 44.6,
-  "e": 47.6,
+  "s": 43.74,
+  "e": 45.99,
   "en": "HIS DRAGON HATCHED IN MY HANDS",
   "zh": "龙王的蛋，在我手里破壳了"
  },
