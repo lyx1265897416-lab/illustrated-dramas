@@ -1,8 +1,8 @@
 {
- "video": "ep1_720_v13.mp4",
- "hold": "ep1_hold_720_v13.mp4",
- "hold_audio": "ep1_hold_audio_v13.m4a",
- "duration": 98.792,
+ "video": "ep1_720_v14.mp4",
+ "hold": "ep1_hold_720_v14.mp4",
+ "hold_audio": "ep1_hold_audio_v14.m4a",
+ "duration": 91.708,
  "captions": [
   {
    "s": 1.84,
@@ -24,7 +24,7 @@
   },
   {
    "s": 15.18,
-   "e": 18.16,
+   "e": 18.14,
    "en": "Tonight, she broke the only rule.",
    "zh": "今晚，她破了唯一的规矩。",
    "pos": "mid"
@@ -37,7 +37,7 @@
   },
   {
    "s": 28.69,
-   "e": 32.18,
+   "e": 32.16,
    "en": "Dragons belong to the first hand that touches them.",
    "zh": "龙，属于第一只碰到它的手。"
   },
@@ -49,7 +49,7 @@
   },
   {
    "s": 39.28,
-   "e": 42.06,
+   "e": 42.08,
    "en": "And its king had come to take it back.",
    "zh": "而它的王，来要回它了。",
    "pos": "top"
@@ -98,26 +98,26 @@
   },
   {
    "s": 74.31,
-   "e": 77.36,
+   "e": 76.83,
    "en": "City Watch! Open up — smuggler's den!",
    "zh": "城卫！开门——走私窝点！",
    "pos": "mid"
   },
   {
-   "s": 78.0,
-   "e": 79.38,
+   "s": 76.88,
+   "e": 78.54,
    "en": "I didn't call them.",
    "zh": "不是我叫的。"
   },
   {
-   "s": 80.02,
-   "e": 82.0,
+   "s": 78.61,
+   "e": 80.61,
    "en": "No. Whoever paid you did.",
    "zh": "不是你。是付你钱的人。"
   },
   {
-   "s": 90.79,
-   "e": 94.0,
+   "s": 88.33,
+   "e": 91.03,
    "en": "Hold on to me — or wait for the Watch.",
    "zh": "抓紧我，或者等城卫来。",
    "pos": "mid"
@@ -130,7 +130,7 @@
   "zh": "龙王的蛋，在我手里破壳了"
  },
  "choice": {
-  "lead": 3.0,
+  "lead": 0.7,
   "question_en": "He's holding out his hand.",
   "question_zh": "他的手停在你面前。",
   "options": [
