@@ -1,8 +1,8 @@
 {
- "video": "ep1_720_v10.mp4",
- "hold": "ep1_hold_720_v10.mp4",
- "hold_audio": "ep1_hold_audio_v10.m4a",
- "duration": 101.708,
+ "video": "ep1_720_v11.mp4",
+ "hold": "ep1_hold_720_v11.mp4",
+ "hold_audio": "ep1_hold_audio_v11.m4a",
+ "duration": 98.75,
  "captions": [
   {
    "s": 1.84,
@@ -12,12 +12,12 @@
   },
   {
    "s": 5.44,
-   "e": 8.95,
+   "e": 8.97,
    "en": "She'd run anything across the border, and never ask what.",
    "zh": "她什么都运，过边境，从不问是什么。"
   },
   {
-   "s": 9.0,
+   "s": 9.02,
    "e": 11.38,
    "en": "Triple pay. Don't open it.",
    "zh": "三倍价钱。别打开。"
@@ -48,84 +48,84 @@
    "zh": "喂。不行。不许喷火——房子是租的。"
   },
   {
-   "s": 42.2,
-   "e": 44.98,
+   "s": 39.28,
+   "e": 42.08,
    "en": "And its king had come to take it back.",
    "zh": "而它的王，来要回它了。",
    "pos": "top"
   },
   {
-   "s": 51.56,
-   "e": 53.9,
+   "s": 48.65,
+   "e": 50.99,
    "en": "Give it to me. Slowly.",
    "zh": "给我。慢一点。",
    "pos": "mid"
   },
   {
-   "s": 62.11,
-   "e": 64.0,
+   "s": 59.19,
+   "e": 61.08,
    "en": "It imprinted. On a thief.",
    "zh": "它认主了。认了个贼。",
    "pos": "mid"
   },
   {
-   "s": 64.05,
-   "e": 66.49,
+   "s": 61.13,
+   "e": 63.57,
    "en": "Courier. Thieves get paid less.",
    "zh": "是信使。贼拿的钱少。",
    "pos": "mid"
   },
   {
-   "s": 67.32,
-   "e": 69.99,
+   "s": 64.4,
+   "e": 67.07,
    "en": "You're holding the heir of the Ash Court.",
    "zh": "你手里的，是灰烬王廷的继承人。",
    "pos": "top"
   },
   {
-   "s": 70.06,
-   "e": 72.48,
+   "s": 67.15,
+   "e": 69.56,
    "en": "Take it from you now, and it dies.",
    "zh": "现在把它从你身上拿走，它会死。",
    "pos": "mid"
   },
   {
-   "s": 75.36,
-   "e": 77.17,
+   "s": 72.44,
+   "e": 74.22,
    "en": "So I'm taking you.",
    "zh": "所以，我带走你。",
    "pos": "mid"
   },
   {
-   "s": 77.22,
-   "e": 80.28,
+   "s": 74.27,
+   "e": 77.34,
    "en": "City Watch! Open up — smuggler's den!",
    "zh": "城卫！开门——走私窝点！",
    "pos": "mid"
   },
   {
-   "s": 80.92,
-   "e": 82.42,
+   "s": 77.96,
+   "e": 79.46,
    "en": "I didn't call them.",
    "zh": "不是我叫的。"
   },
   {
-   "s": 82.91,
-   "e": 84.95,
+   "s": 79.95,
+   "e": 81.99,
    "en": "No. Whoever paid you did.",
    "zh": "不是你。是付你钱的人。"
   },
   {
-   "s": 93.77,
-   "e": 97.81,
+   "s": 90.81,
+   "e": 94.85,
    "en": "Hold on to me — or wait for the Watch.",
    "zh": "抓紧我，或者等城卫来。",
    "pos": "mid"
   }
  ],
  "title": {
-  "s": 43.74,
-  "e": 45.99,
+  "s": 40.82,
+  "e": 43.07,
   "en": "HIS DRAGON HATCHED IN MY HANDS",
   "zh": "龙王的蛋，在我手里破壳了"
  },
