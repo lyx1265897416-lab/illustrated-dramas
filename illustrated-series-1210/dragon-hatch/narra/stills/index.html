@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>龙王的蛋 · Narra 剧照确认（低清 12-17）</title>
+<style>
+body{margin:0;font:15px/1.6 -apple-system,"PingFang SC",sans-serif;background:#141313;color:#eee}
+main{max-width:1200px;margin:0 auto;padding:20px 16px 120px}
+h1{font-size:22px;margin:0 0 6px}h2{font-size:18px;margin:34px 0 4px}
+.sum{background:#222;border-radius:10px;padding:12px 16px;margin:12px 0}.sum li{margin:2px 0}
+.muted{color:#999;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:12px}
+.card{background:#1f1e1e;border-radius:10px;overflow:hidden;border:2px solid transparent}
+.card.ok{border-color:#3d8f5a}.card.fix{border-color:#c0573c}
+.imgs{display:flex;gap:2px}.imgs img{width:100%;display:block;cursor:zoom-in;aspect-ratio:2/3;object-fit:cover}
+.imgs.two img{width:50%}
+.b{padding:8px 10px}.id{font-weight:600}.tag{display:inline-block;font-size:12px;background:#4a3a1a;color:#f2c46b;border-radius:4px;padding:0 6px;margin-left:6px}
+.note{color:#f0a070;font-size:13px;margin-top:4px}
+.btns{display:flex;gap:6px;margin-top:8px}.btns button{flex:1;border:0;border-radius:6px;padding:6px;background:#333;color:#ddd;font-size:14px;cursor:pointer}
+.card.ok .bo{background:#3d8f5a;color:#fff}.card.fix .bf{background:#c0573c;color:#fff}
+textarea{width:100%;box-sizing:border-box;margin-top:6px;background:#111;color:#eee;border:1px solid #444;border-radius:6px;padding:6px;font:inherit;font-size:13px;display:none}
+.card.fix textarea{display:block}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#0c0c0c;border-top:1px solid #333;padding:10px 16px;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap}
+.bar button{border:0;border-radius:8px;padding:8px 14px;background:#e0b24a;color:#111;font-weight:600;cursor:pointer}.bar .sec{background:#333;color:#ddd}
+#out{display:none;position:fixed;inset:10% 10%;background:#1b1b1b;border:1px solid #555;border-radius:10px;padding:14px;z-index:9}
+#out textarea{display:block;height:70%}
+#zoom{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:8;align-items:center;justify-content:center}#zoom img{max-height:96vh;max-width:96vw}
+</style></head><body><main>
+<h1>《龙王的蛋，在我手里破壳了》Narra 剧照确认 <span class="muted">低清预览 · 12-17</span></h1>
+<div class="sum"><b>结论：第 1 集 29 张 + 剧照库 28 张都已过质检并接进 Narra 测试环境，等你确认。</b>
+<ul>
+<li><b>第 1 集剧照</b>：全部取自已确认的视频 v14，裁成 2:3，播放时跟着台词切换。de10、de18 换过同镜头里更好的帧。</li>
+<li><b>剧照库</b>：给第 2 集起实时生成时挑图用，按后面几集的地点新出，画风和人物按定装。独立质检后有 5 张整张重出过；另有 2 张试了几次仍不合格，没放进库。</li>
+<li>橙色小字是已知的小瑕疵，觉得不行就点「返修」写一句，没问题就点「通过」，最后点底部「导出」发给我。不点的默认通过。</li>
+</ul><span class="muted">页面里是压缩过的低清图，点图可放大。上线用的是 1672×2508 原图。</span></div>
+<h2>一、第 1 集剧照（29 张）</h2><div class="muted">按播放顺序，标题是对应的台词句号和视频时间。</div><div class="grid" id="ep1"></div>
+<h2>二、剧照库（28 张）</h2><div class="muted">按地点排：屋顶 5、王廷大厅 5、龙巢 5、客房 5、石桥 4、悬崖 2、城门 2。</div><div class="grid" id="lib"></div>
+</main>
+<div class="bar"><span id="cnt" class="muted"></span><button onclick="allok()" class="sec">其余全部通过</button><button onclick="exp()">导出</button></div>
+<div id="out"><b>复制下面这段发给我</b><textarea id="ot" readonly></textarea><div style="margin-top:8px"><button onclick="cp()">复制</button> <button onclick="out.style.display='none'">关闭</button></div></div>
+<div id="zoom" onclick="this.style.display='none'"><img id="zi"></div>
+<script>
+const D={"ep1": [{"id": "de01", "img": "img/de01.jpg", "title": "第 1 句 · 视频 3.2 秒", "desc": "雨巷拱门下的木箱上放着上锁的胡桃木盒，盖缝透出金光；掮客戴黑皮手套的手从左上伸来按在盒上，旁边一个钱袋", "note": ""}, {"id": "de02", "img": "img/de02.jpg", "title": "第 2 句 · 视频 8.1 秒", "desc": "拱门下，芮恩（棕色风衣、低马尾）侧头看黑袍掮客，左手捏着钱袋，右手搭在挎包上", "note": ""}, {"id": "de03", "img": "img/de03.jpg", "title": "第 3 句 · 视频 12.8 秒", "desc": "风衣下摆滴着雨，系带长靴迈进阁楼的木板门，门后是黑暗的楼梯", "note": ""}, {"id": "de04", "img": "img/de04.jpg", "title": "第 4 句 · 视频 14.7 秒", "desc": "阁楼小木桌上，两只戴露指手套的手扶住木盒，盒盖缝里的金光照亮锁扣，左边一盏油灯", "note": ""}, {"id": "de05", "img": "img/de05.jpg", "title": "第 5 句 · 视频 17.7 秒", "desc": "芮恩站在木桌后，一手抵着下巴犹豫，一手按在木盒上，侧眼看向门口", "note": ""}, {"id": "de06", "img": "img/de06.jpg", "title": "第 6 句 · 视频 21.6 秒", "desc": "第一视角：右手已裸手，正把挂锁从木盒锁扣上取下，左手戴手套按着盒盖", "note": ""}, {"id": "de07", "img": "img/de07.jpg", "title": "第 7 句 · 视频 26.3 秒", "desc": "芮恩双手捧着裂开发金光的白蛋，龙崽从蛋壳里探出头来", "note": ""}, {"id": "de08", "img": "img/de08.jpg", "title": "第 8 句 · 视频 30.9 秒", "desc": "芮恩眼睛特写，瞳孔里映出一圈细金鳞环围着小火苗的认主纹", "note": ""}, {"id": "de09", "img": "img/de09.jpg", "title": "第 9 句 · 视频 34.8 秒", "desc": "第一视角：龙崽坐在戴露指手套的左手掌心，右手裸手从下面伸过来，手背干净", "note": ""}, {"id": "de10", "img": "img/de10.jpg", "title": "第 10–11 句 · 视频 37.1 秒", "desc": "第一视角：左手（戴手套）托着龙崽，右手掌心摊开，浮出金色认主纹，身后是阁楼斜顶和高窗", "note": "掌心有几道细金线从纹章往外溢，是视频原片画法，同镜头没有不带细线的帧", "tag": "换过帧"}, {"id": "de11", "img": "img/de11.jpg", "title": "第 12 句 · 视频 40.1 秒", "desc": "阁楼高窗外雨夜，一条大龙的黑影掠过屋顶；画面左下是戴手套的手和龙崽的头", "note": ""}, {"id": "de12", "img": "img/de12.jpg", "title": "第 13 句 · 视频 10.9 秒", "desc": "阁楼窗外的屋顶空镜：雨夜石板屋顶、亮着油灯的老虎窗、烟囱，远处火山红光", "note": ""}, {"id": "de13", "img": "img/de13.jpg", "title": "第 14 句 · 视频 41.3 秒", "desc": "窗下小木桌上，打开的木盒里只剩干草，油灯里的烛火被风压弯", "note": ""}, {"id": "de14", "img": "img/de14.jpg", "title": "第 15 句 · 视频 43.0 秒", "desc": "第一视角：龙崽坐在戴手套的左手上，右手掌心的金纹发光，油灯冒着刚熄的烟，窗外雨夜", "note": ""}, {"id": "de15", "img": "img/de15.jpg", "title": "第 16 句 · 视频 44.8 秒", "desc": "龙王塞弗林从窗口落进阁楼，单膝半蹲、一手撑地，披风在身后扬起", "note": ""}, {"id": "de16", "img": "img/de16.jpg", "title": "第 17 句 · 视频 46.7 秒", "desc": "塞弗林站起来，右手按在胸前绶带上看着你；画面下方是第一视角：龙崽在戴手套的左手上，右手掌心金纹发光", "note": ""}, {"id": "de17", "img": "img/de17.jpg", "title": "第 18 句 · 视频 49.9 秒", "desc": "塞弗林近景，朝你伸出右手、掌心朝上，下方露出龙崽的头顶", "note": ""}, {"id": "de18", "img": "img/de18.jpg", "title": "第 19–21 句 · 视频 51.8 秒", "desc": "第一视角：龙崽在你戴手套的左手掌心里直起身子对他嘶叫，他的手停在半空", "note": "这一镜你掌心的金纹只是一团橙光，没画出鳞片环（视频原片整镜都这样）", "tag": "换过帧"}, {"id": "de19", "img": "img/de19.jpg", "title": "第 22 句 · 视频 55.6 秒", "desc": "他的右手袖口被火燎焦，另一只手从右边伸来两指捻灭火星，冒出一缕青烟", "note": "他的手和你的手衔接处略挤；右边附了同镜头备选帧", "alt": "img/de19_alt.jpg"}, {"id": "de20", "img": "img/de20.jpg", "title": "第 23–29 句 · 视频 65.6 秒", "desc": "第一视角俯拍：龙崽在你戴手套的左手上闭眼睡着；他的手从下托住你的右手，拇指按在掌心金纹上", "note": ""}, {"id": "de21", "img": "img/de21.jpg", "title": "第 24 句 · 视频 68.4 秒", "desc": "塞弗林脸部特写，垂眼看你，领口的金龙刺绣", "note": ""}, {"id": "de22", "img": "img/de22.jpg", "title": "第 25–28 句 · 视频 60.8 秒", "desc": "塞弗林近景开口说话，身后是油灯和雨窗", "note": ""}, {"id": "de23", "img": "img/de23.jpg", "title": "第 30–33 句 · 视频 70.8 秒", "desc": "第一视角：龙崽坐在你右手掌心，随你心跳越来越亮，掌心金光炸开", "note": ""}, {"id": "de24", "img": "img/de24.jpg", "title": "第 34–38 句 · 视频 73.1 秒", "desc": "塞弗林朝你伸手，下方露出龙崽的头顶", "note": ""}, {"id": "de25", "img": "img/de25.jpg", "title": "第 39–46 句 · 视频 75.5 秒", "desc": "塞弗林侧头看向楼梯门；画面左下第一视角，龙崽在你右手掌心发着光", "note": ""}, {"id": "de26", "img": "img/de26.jpg", "title": "第 47 句 · 视频 81.0 秒", "desc": "塞弗林抬手去解肩头的金链，半披风还在他左肩", "note": ""}, {"id": "de27", "img": "img/de27.jpg", "title": "第 48–52 句 · 视频 84.0 秒", "desc": "半披风（黑呢、石榴红里）已经裹到你身上，你戴手套的左手攥住披风边，他低头看你", "note": ""}, {"id": "de28", "img": "img/de28.jpg", "title": "第 53–56 句 · 视频 87.0 秒", "desc": "塞弗林蹲上敞开的窗台，一手扶窗框回头看你，窗外雨夜屋顶和远处火山", "note": ""}, {"id": "de29", "img": "img/de29.jpg", "title": "第 57–58 句 · 视频 89.8 秒", "desc": "塞弗林在窗台上朝你伸出手，掌心朝上，雨落在他头发上，身后城镇灯火和火山", "note": ""}], "lib": [{"id": "dl01", "img": "img/dl01.jpg", "title": "屋顶 · 雨夜", "desc": "空镜：湿石板瓦、烟囱，远处火山发红", "note": ""}, {"id": "dl03", "img": "img/dl03.jpg", "title": "屋顶 · 雨夜", "desc": "第一视角：他蹲在你身前，你披风缝里漏出金光", "note": "质检有条件合格：你披风缝里的光有点像布边在烧"}, {"id": "dl04", "img": "img/dl04.jpg", "title": "屋顶 · 雨夜", "desc": "过你肩：他看着你", "note": ""}, {"id": "dl05", "img": "img/dl05.jpg", "title": "屋顶 · 雨夜", "desc": "两人背影：你披着他的半披风，并肩站着", "note": "质检有条件合格：他肩上的绶带左右反了"}, {"id": "dl06", "img": "img/dl06.jpg", "title": "屋顶 · 雨夜", "desc": "他的近景：雨里红瞳往下看", "note": ""}, {"id": "dl07", "img": "img/dl07.jpg", "title": "王廷大厅 · 夜", "desc": "空镜：黑石柱、烛台、空王座", "note": ""}, {"id": "dl08", "img": "img/dl08.jpg", "title": "王廷大厅 · 夜", "desc": "他在王座前，半披风在左肩", "note": ""}, {"id": "dl09", "img": "img/dl09.jpg", "title": "王廷大厅 · 夜", "desc": "第一视角：你双手递还叠好的半披风", "note": ""}, {"id": "dl10", "img": "img/dl10.jpg", "title": "王廷大厅 · 日", "desc": "维斯珀中景", "note": ""}, {"id": "dl11", "img": "img/dl11.jpg", "title": "王廷大厅 · 日", "desc": "过你肩看维斯珀（议会，你穿深蓝长裙、冰蓝毛领披风）", "note": ""}, {"id": "dl13", "img": "img/dl13.jpg", "title": "龙巢 · 夜", "desc": "空镜：岩洞、草窝、铜提灯", "note": ""}, {"id": "dl14", "img": "img/dl14.jpg", "title": "龙巢 · 日", "desc": "他跪在空草窝旁", "note": ""}, {"id": "dl15", "img": "img/dl15.jpg", "title": "龙巢 · 夜", "desc": "第一视角：龙崽站在你右手指根，掌心金纹露出来，下方是草窝", "note": "", "tag": "质检后重出"}, {"id": "dl16", "img": "img/dl16.jpg", "title": "龙巢 · 夜", "desc": "过你肩：他蹲在窝边看龙崽", "note": "龙崽大约和他一只手一样长，勉强过", "tag": "质检后重出"}, {"id": "dl17", "img": "img/dl17.jpg", "title": "龙巢 · 日", "desc": "氛围镜：龙崽睡在窝里", "note": "", "tag": "质检后重出"}, {"id": "dl18", "img": "img/dl18.jpg", "title": "客房 · 夜", "desc": "空镜：石墙、木门、床边地上的草窝", "note": ""}, {"id": "dl19", "img": "img/dl19.jpg", "title": "客房 · 夜", "desc": "他靠门框抱臂，你戴手套的左手扶着门", "note": "质检有条件合格：他身后应是走廊，画成了房间；袖子上有两三个小焦点"}, {"id": "dl20", "img": "img/dl20.jpg", "title": "客房 · 夜", "desc": "他在门口的近景，颈侧有细鳞", "note": ""}, {"id": "dl21", "img": "img/dl21.jpg", "title": "客房 · 夜", "desc": "第一视角：右手托着发亮的龙崽", "note": "质检有条件合格：门外是露天庭院，和别的客房图对不上；金纹被龙崽挡住"}, {"id": "dl22", "img": "img/dl22.jpg", "title": "客房 · 日", "desc": "你掌心托着一簇小火，他看着你", "note": ""}, {"id": "dl23", "img": "img/dl23.jpg", "title": "石桥 · 雨夜", "desc": "空镜：桥上一盏灯", "note": ""}, {"id": "dl24", "img": "img/dl24.jpg", "title": "石桥 · 雨夜", "desc": "你托起龙崽照亮他，远处有城卫的提灯", "note": ""}, {"id": "dl25", "img": "img/dl25.jpg", "title": "石桥 · 雨夜", "desc": "背影：他走在前面，你跟在后面", "note": ""}, {"id": "dl26", "img": "img/dl26.jpg", "title": "石桥 · 雨夜", "desc": "他的近景（对应 “Did you do this?”）", "note": ""}, {"id": "dl27", "img": "img/dl27.jpg", "title": "悬崖平台 · 黄昏", "desc": "空镜：火山和王廷", "note": ""}, {"id": "dl28", "img": "img/dl28.jpg", "title": "悬崖平台 · 黄昏", "desc": "他站在风里，你右手托着龙崽", "note": "", "tag": "质检后重出"}, {"id": "dl29", "img": "img/dl29.jpg", "title": "城门 · 黎明", "desc": "空镜：城门敞开，外面是出城的路", "note": ""}, {"id": "dl30", "img": "img/dl30.jpg", "title": "城门 · 黎明", "desc": "过你肩看他站在城门下", "note": "", "tag": "质检后重出"}]},KEY='narra-dragonegg-stills-1217';
+let S={};try{S=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(_){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(_){};cnt()}
+function card(it){const c=document.createElement('div');c.className='card';c.id='c_'+it.id;
+ const imgs=it.alt?`<div class="imgs two"><img src="${it.img}"><img src="${it.alt}"></div>`:`<div class="imgs"><img src="${it.img}"></div>`;
+ c.innerHTML=imgs+`<div class="b"><span class="id">${it.id}</span>${it.tag?`<span class="tag">${it.tag}</span>`:''}<div class="muted">${it.title}</div><div>${it.desc}</div>${it.note?`<div class="note">${it.note}</div>`:''}${it.alt?'<div class="muted">左：现用 · 右：备选（返修时写“换备选”即可）</div>':''}
+ <div class="btns"><button class="bo">通过</button><button class="bf">返修</button></div><textarea placeholder="哪里不对、想怎么改"></textarea></div>`;
+ c.querySelectorAll('img').forEach(i=>i.onclick=()=>{zi.src=i.src;zoom.style.display='flex'});
+ const ta=c.querySelector('textarea');
+ c.querySelector('.bo').onclick=()=>{S[it.id]={s:'ok'};paint(c,it.id);save()};
+ c.querySelector('.bf').onclick=()=>{S[it.id]={s:'fix',n:ta.value};paint(c,it.id);save();ta.focus()};
+ ta.oninput=()=>{S[it.id]={s:'fix',n:ta.value};save()};
+ if(S[it.id]&&S[it.id].n)ta.value=S[it.id].n;paint(c,it.id);return c}
+function paint(c,id){c.classList.toggle('ok',S[id]&&S[id].s=='ok');c.classList.toggle('fix',S[id]&&S[id].s=='fix')}
+D.ep1.forEach(it=>ep1.appendChild(card(it)));D.lib.forEach(it=>lib.appendChild(card(it)));
+function all(){return D.ep1.concat(D.lib)}
+function cnt(){const a=all(),f=a.filter(i=>S[i.id]&&S[i.id].s=='fix').length,o=a.filter(i=>S[i.id]&&S[i.id].s=='ok').length;document.getElementById('cnt').textContent=`已点通过 ${o} · 返修 ${f} · 共 ${a.length}`}
+function allok(){all().forEach(i=>{if(!S[i.id]||S[i.id].s!='fix')S[i.id]={s:'ok'};paint(document.getElementById('c_'+i.id),i.id)});save()}
+function exp(){const fx=all().filter(i=>S[i.id]&&S[i.id].s=='fix');
+ let t='【龙王的蛋 dragonegg · Narra 剧照确认 1217】Vicky 导出原文\n';
+ t+=`第 1 集 ${D.ep1.length} 张、剧照库 ${D.lib.length} 张：返修 ${fx.length} 张，其余通过。\n`;
+ fx.forEach((i,n)=>t+=`${n+1} ${i.id}（${i.desc}）返修：${S[i.id].n||'（没写原因）'}\n`);
+ ot.value=t;out.style.display='block'}
+function cp(){try{navigator.clipboard.writeText(ot.value)}catch(_){ot.select()}}
+cnt();
+</script></body></html>
